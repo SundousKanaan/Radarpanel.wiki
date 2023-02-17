@@ -35,4 +35,5 @@ Ik twijfelde tussen het bouwen van een modulair bedieningspaneel en het maken va
  <br> <img src="https://64.media.tumblr.com/9058391f524aba9ea94363fe21f99bce/tumblr_pdo6uzLC1o1wez7sto1_500.gifv" width="375px" alt="inspiratie foto 19">
 
 
-## Titel
+## Mijn idee schets:
+ <br> <img src="https://i.pinimg.com/564x/d1/42/c7/d142c773cc040f33a6689b2584649619.jpg" width="1000px" alt="inspiratie foto 1">
