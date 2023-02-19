@@ -1,4 +1,4 @@
-# WEEK 1
+# WEEK 2
 In week 2 ben ik begonnen met mijn schets uit week 1 en het toevoegen van werkelementen. Ik probeerde te beginnen met iets simpels, namelijk het bouwen van een 3D-knop die de achtergrondkleur kan veranderen.
 
 **HTML:**
