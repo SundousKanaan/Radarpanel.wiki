@@ -25,7 +25,7 @@ In week 2 ben ik begonnen met mijn schets uit week 1 en het toevoegen van werkel
 
 <br> De knop werkte zoals verwacht, dus ben ik in eerste instantie begonnen met werken aan de radar en heb ik nagedacht over welke elementen ik in mijn HTML-bestand moest gebruiken.
 
-
+<hr>
 
 ## CSS gradient 
 
@@ -72,6 +72,7 @@ Met de normale gradient moet ik handmatig alle nummers en percentages aanpassen 
 
 <img src="https://github.com/SundousKanaan/css-to-the-rescue-2223/blob/main/README-images/radar-gradient-2-resultaat.png?raw=true" height="300px" alt="repeating  gradient resultaat">
 
+<hr>
 
 ## @property
 
@@ -108,6 +109,7 @@ Om de zoekindicator in de radar te maken, heb ik een aanwijzer gemaakt met de el
 
 <img src="https://github.com/SundousKanaan/css-to-the-rescue-2223/blob/main/README-images/radar-gradient-eind-resultaat.png?raw=true" height="300px" alt="De eind resultaat van de radarscherm">
 
+<hr>
 
 ## Draaiknop
 
@@ -328,5 +330,11 @@ Ik heb een ul gebruikt en elk label in een li geplaatst, maar ik had problemen o
 
 
 <img src="https://github.com/SundousKanaan/css-to-the-rescue-2223/blob/main/README-images/Draaiknop-v2.png?raw=true" height="300px" alt="Draaiknop versie 2">
+
+<hr>
+
+## Gast presentatie 
+
+
 
 <img src="" height="300px" alt="foto">
