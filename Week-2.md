@@ -52,7 +52,7 @@ Resultaat:
 
 <img src="https://github.com/SundousKanaan/css-to-the-rescue-2223/blob/819e8b745c68971a8cc279e894e5a641e3a408cf/README-images/radar-gradient-1-resultaat.png" height="300px" alt="gradient resultaat">
 
-### repeating gradient code:
+### Repeating gradient code:
 
 css: 
 
@@ -70,7 +70,7 @@ css:
 
 Resultaat:
 
-<img src="https://github.com/SundousKanaan/css-to-the-rescue-2223/blob/main/README-images/radar-gradient-2-resultaat.png?raw=true" height="300px" alt="repeating  gradient resultaat ">
+<img src="https://github.com/SundousKanaan/css-to-the-rescue-2223/blob/main/README-images/radar-gradient-2-resultaat.png?raw=true" height="300px" alt="repeating  gradient resultaat">
 
 
 ## @property
@@ -103,6 +103,10 @@ css:
            --radar-angle:360deg;
         }
     }
+
+### Eind resultaat van de radarscherm
+
+<img src="https://github.com/SundousKanaan/css-to-the-rescue-2223/blob/main/README-images/radar-gradient-eind-resultaat.png?raw=true" height="300px" alt="De eind resultaat van de radarscherm">
 
 
 
