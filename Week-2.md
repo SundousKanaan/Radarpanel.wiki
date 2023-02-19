@@ -31,6 +31,10 @@ Resultaat:
 
 Ik begon te werken aan het radarscherm waar ik verschillende soorten componenten samen moest tekenen. Ik had het basisidee om het te maken, maar wist zeker dat het veel minder moeite kostte. Het gebruikte repeating-radial-gradient i.p.v radial-gradient.
 
+Met de normale gradient moet ik handmatig alle nummers en percentages aanpassen om een herhalende gradient te krijgen, maar met de repeating gradient hoef ik slechts één regel aan te passen en past de code automatisch de rest van de regels aan.
+
+### gradient code:
+
 HTML:
 
     <body>
@@ -41,14 +45,14 @@ HTML:
 
 css:
 
-<img src="https://github.com/SundousKanaan/css-to-the-rescue-2223/blob/main/README-images/radar-gradient-1.png?raw=true" height="300px" alt="3D-test button css code">
+<img src="https://github.com/SundousKanaan/css-to-the-rescue-2223/blob/main/README-images/radar-gradient-1.png?raw=true" height="300px" alt="gradient resultaat code">
 
 
 Resultaat:
 
-<img src="https://github.com/SundousKanaan/css-to-the-rescue-2223/blob/main/README-images/radar-gradient-1-resultaat.png?raw=true" height="300px" alt="3D-test button with the code">
+<img src="https://github.com/SundousKanaan/css-to-the-rescue-2223/blob/819e8b745c68971a8cc279e894e5a641e3a408cf/README-images/radar-gradient-1-resultaat.png" height="300px" alt="gradient resultaat">
 
-### Minder moeite code:
+### repeating gradient code:
 
 css: 
 
@@ -66,4 +70,6 @@ css:
 
 Resultaat:
 
-<img src="https://github.com/SundousKanaan/css-to-the-rescue-2223/blob/main/README-images/radar-gradient-1-resultaat.png?raw=true" height="300px" alt="3D-test button with the code">
+<img src="https://github.com/SundousKanaan/css-to-the-rescue-2223/blob/main/README-images/radar-gradient-2-resultaat.png?raw=true" height="300px" alt="repeating  gradient resultaat ">
+
+
