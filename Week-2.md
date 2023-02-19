@@ -109,6 +109,9 @@ css:
 <img src="https://github.com/SundousKanaan/css-to-the-rescue-2223/blob/main/README-images/radar-gradient-eind-resultaat.png?raw=true" height="300px" alt="De eind resultaat van de radarscherm">
 
 
+## Draaiknop
+
+In eerste instantie probeerde ik het selectiemenu te gebruiken om de doelselectieknop te maken, maar dit type menu bleef gesloten en ik kon de opties niet op een geschikte manier aanpassen voor de knop
 
 
 
