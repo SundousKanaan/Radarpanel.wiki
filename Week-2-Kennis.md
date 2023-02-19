@@ -53,7 +53,7 @@ Beteken voor de browser "Ik ga dit stylen"
 
 ***
 
-**Color peker**
+## Color peker
 
             /* Tegen de browser: mijn element in is in de dark mode*/
             input{
@@ -62,7 +62,7 @@ Beteken voor de browser "Ik ga dit stylen"
 
 ***
 
-**Complex page transitions**
+## Complex page transitions
 
             html{
                 scroll-behavior:smooth;
@@ -90,7 +90,7 @@ Beteken voor de browser "Ik ga dit stylen"
 
 ***
 
-# Carousels
+## Carousels
 
             scroll-snap-*
 
@@ -104,7 +104,7 @@ Beteken voor de browser "Ik ga dit stylen"
             }
 
 ***
-# loeding
+## loeding
 
             <img src=" " loeding="lazy" alt="">
 
@@ -114,7 +114,7 @@ Beteken voor de browser "Ik ga dit stylen"
 
 ***
 
-# download attribuut
+## download attribuut
 
             <a herf=" xxxx.pdf " download>
             /* Het download attribuut geeft aan dat het doel (het bestand gespecificeerd in het hrefattribuut)
@@ -123,7 +123,7 @@ Beteken voor de browser "Ik ga dit stylen"
 
 ***
 
-# details
+## <details>
 
         <details>
             <summary> a </summary>
@@ -139,7 +139,7 @@ codepen link: (https://codepen.io/Sundous/pen/vYzNPPy)
 
 *** 
 
-# dialog
+## <dialog>
 
 Zit in de top layer
 
