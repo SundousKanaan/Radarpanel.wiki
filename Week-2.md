@@ -73,3 +73,38 @@ Resultaat:
 <img src="https://github.com/SundousKanaan/css-to-the-rescue-2223/blob/main/README-images/radar-gradient-2-resultaat.png?raw=true" height="300px" alt="repeating  gradient resultaat ">
 
 
+## @property
+
+Om de zoekindicator in de radar te maken, heb ik een aanwijzer gemaakt met de elementen. Het was echter niet mogelijk om deze te verplaatsen zonder [@property](https://developer.mozilla.org/en-US/docs/Web/CSS/@property) te gebruiken, waarbij ik een variabele moest definiëren en animeren, kon dit door de variabele een beginwaarde te geven en deze te wijzigen.
+
+css:
+
+    background-image:
+        conic-gradient(
+        from var(--radar-angle, 0deg),
+        transparent,
+        var(--radar-neon) 44.8deg,
+        transparent 45.2deg
+        );
+
+
+    @property --radar-angle {
+        syntax: "<angle>";
+        inherits: true;
+        initial-value: 0deg;
+    }
+
+
+    @keyframes radar{
+        0%{
+           --radar-angle:0deg;
+        }
+        100%{
+           --radar-angle:360deg;
+        }
+    }
+
+
+
+
+
