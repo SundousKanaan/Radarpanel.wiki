@@ -23,3 +23,15 @@ Resultaat:
 
 
 <br> De knop werkte zoals verwacht, dus ben ik in eerste instantie begonnen met werken aan de radar en heb ik nagedacht over welke elementen ik in mijn HTML-bestand moest gebruiken.
+
+<hr>
+
+Ik begon te werken aan het radarscherm waar ik verschillende soorten componenten samen moest tekenen. Ik had het basisidee om het te maken, maar wist zeker dat het veel minder moeite kostte. Het gebruikte repeating-radial-gradient i.p.v radial-gradient.
+
+HTML:
+
+    <body>
+       <header>
+            <span></span>
+       </header>
+    </body>
