@@ -1,5 +1,3 @@
-
-## Inspiratie wall:
   <br> Ik heb foto's en gifs verzameld ter inspiratie en als visuele hulp.
 
   <br> <img src="https://i.pinimg.com/564x/d1/42/c7/d142c773cc040f33a6689b2584649619.jpg" width="375px" alt="inspiratie foto 1">
