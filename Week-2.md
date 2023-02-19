@@ -12,11 +12,12 @@ HTML:
     </body>
 
 css:
-<br> <img src="https://github.com/SundousKanaan/css-to-the-rescue-2223/blob/main/readmeimgs/button1code.png?raw=true" width="80%" alt="3D-test button css code">
+
+<img src="https://github.com/SundousKanaan/css-to-the-rescue-2223/blob/main/readmeimgs/button1code.png?raw=true" width="80%" alt="3D-test button css code">
 
 Resultaat:
 
-<br> <img src="https://github.com/SundousKanaan/css-to-the-rescue-2223/blob/main/readmeimgs/button1resutlaaat.png?raw=true" height="350px" alt="3D-test button with the code">
+<img src="https://github.com/SundousKanaan/css-to-the-rescue-2223/blob/main/readmeimgs/button1resutlaaat.png?raw=true" height="350px" alt="3D-test button with the code">
 <img src="https://user-images.githubusercontent.com/94317411/219960100-e969268c-2352-4611-81e1-b9a7b34f0a14.png" height="350px" alt="3D-test button Resultaat">
 
 
