@@ -328,5 +328,11 @@ Ik heb een ul gebruikt en elk label in een li geplaatst, maar ik had problemen o
 
 
 
-
 <img src="https://github.com/SundousKanaan/css-to-the-rescue-2223/blob/main/README-images/Draaiknop-v2.png?raw=true" height="300px" alt="Draaiknop versie 2">
+
+---
+Ik wil ook vissen als doelwitten maken met pixel art, zodat ik kan proberen om het schieteffect aan te passen. Ik heb een eerste schets gemaakt van mijn vis en vervolgens cijfers geschreven om mij te helpen bij het positioneren van mijn vierkanten.
+
+Het was goed om te ontdekken dat ik de pixel art kon maken met slechts één HTML-element, dankzij de "box-shadow".
+
+<img src="https://github.com/SundousKanaan/Radarpanel/blob/19ca18e24c4aaa9c4006f55b5cf565c4eddba8ba/README-images/pixel-art-1.jpg" height="300px" alt="mijn pixel vis schets">
