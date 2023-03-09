@@ -339,9 +339,9 @@ Het was goed om te ontdekken dat ik de pixel art kon maken met slechts één HTM
 
 <img src="https://github.com/SundousKanaan/Radarpanel/blob/19ca18e24c4aaa9c4006f55b5cf565c4eddba8ba/README-images/pixel-art-1.jpg" height="300px" alt="mijn pixel vis schets">
 
-<img src="https://github.com/SundousKanaan/Radarpanel/blob/19ca18e24c4aaa9c4006f55b5cf565c4eddba8ba/README-images/pixel-art-1.jpg" height="300px" alt="mijn pixel vis schets">
+<img src="https://github.com/SundousKanaan/Radarpanel/blob/fe26f372a007011b62b90bf131fadc8fac6f391a/README-images/shooting-schets.jpg" height="300px" alt="mijn pixel shooting schets">
 
-<img src="https://github.com/SundousKanaan/Radarpanel/blob/19ca18e24c4aaa9c4006f55b5cf565c4eddba8ba/README-images/pixel-art-1.jpg" height="300px" alt="mijn pixel vis schets">
+<img src="https://github.com/SundousKanaan/Radarpanel/blob/fe26f372a007011b62b90bf131fadc8fac6f391a/README-images/duck-schets.jpg" height="300px" alt="mijn pixel duck schets">
 
 ---
 
@@ -354,5 +354,5 @@ Ik wilde bubbels maken en animeren, dus heb ik een pad gemaakt in Adobe Illustra
         <!-- bubbel 2 -->
         <?xml version="1.0" encoding="UTF-8"?><svg id="a" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 528.3 76.28"><defs><style>.c{fill:none;stroke:#1d1d1b;stroke-miterlimit:10;}</style></defs><g id="b"><path class="c" d="M527.85,39.7c-7.58-15.37-20.45-35.25-40-38.71-39.46-6.99-57.53,62.61-116.77,73.55-45.12,8.33-55.82-28.02-123.72-28.06-43.84-.03-54.27,15.12-94.99,19.68-35.23,3.94-86.12-.83-152.11-41.61"/></g></svg>
 
-<img src="https://github.com/SundousKanaan/css-to-the-rescue-2223/blob/main/README-images/Draaiknop-v2.png?raw=true" height="300px" alt="padden voorbeeld schets">
+<img src="https://github.com/SundousKanaan/Radarpanel/blob/fe26f372a007011b62b90bf131fadc8fac6f391a/README-images/padden-schets.jpg" height="300px" alt="padden voorbeeld schets">
 
