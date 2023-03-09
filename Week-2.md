@@ -330,7 +330,3 @@ Ik heb een ul gebruikt en elk label in een li geplaatst, maar ik had problemen o
 
 
 <img src="https://github.com/SundousKanaan/css-to-the-rescue-2223/blob/main/README-images/Draaiknop-v2.png?raw=true" height="300px" alt="Draaiknop versie 2">
-
-
-
-<img src="" height="300px" alt="foto">
