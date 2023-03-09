@@ -32,5 +32,5 @@ Willekeurig zoeken op google afbeeldingen
 
 ## Pexil art
 
-  <br> <img src="https://csg.tinkercad.com/things/fmaHTV74Qt4/t725.png?rev=104&s=&v=0" height="375px" alt="inspiratie foto 17">
-       <img src="https://c8.alamy.com/comp/2H7PHCN/yellow-duck-pixel-art-icon-isolated-on-white-2H7PHCN.jpg" height="375px" alt="inspiratie foto 18">
+  <br> <img src="https://csg.tinkercad.com/things/fmaHTV74Qt4/t725.png?rev=104&s=&v=0" height="275px" alt="inspiratie foto 17">
+       <img src="https://c8.alamy.com/comp/2H7PHCN/yellow-duck-pixel-art-icon-isolated-on-white-2H7PHCN.jpg" height="275px" alt="inspiratie foto 18">
