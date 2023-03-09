@@ -30,3 +30,7 @@ Willekeurig zoeken op google afbeeldingen
         
  <br> <img src="https://64.media.tumblr.com/9058391f524aba9ea94363fe21f99bce/tumblr_pdo6uzLC1o1wez7sto1_500.gifv" width="375px" alt="inspiratie foto 19">
 
+## Pexil art
+
+  <br> <img src="https://csg.tinkercad.com/things/fmaHTV74Qt4/t725.png?rev=104&s=&v=0" height="375px" alt="inspiratie foto 17">
+       <img src="https://c8.alamy.com/comp/2H7PHCN/yellow-duck-pixel-art-icon-isolated-on-white-2H7PHCN.jpg" height="375px" alt="inspiratie foto 18">
